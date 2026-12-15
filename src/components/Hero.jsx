@@ -43,8 +43,8 @@ function Hero() {
         {/* FORMULARIO */}
         <div className="bg-white text-slate-900 rounded-xl p-7 shadow-xl">
           <h2 className="text-2xl font-bold">
-            Cuéntanos sobre tu proyecto
-          </h2>
+           Recibe tu cotización gratis
+          </h2> 
 
           <p className="text-slate-500 text-sm mt-2">
             Solicita una primera asesoría con nuestro equipo.
@@ -85,7 +85,7 @@ function Hero() {
               type="button"
               className="w-full bg-amber-500 text-slate-950 font-semibold py-3 rounded-md hover:bg-amber-400 transition"
             >
-              Solicitar asesoría
+              Solicitar cotización
             </button>
           </form>
         </div>
